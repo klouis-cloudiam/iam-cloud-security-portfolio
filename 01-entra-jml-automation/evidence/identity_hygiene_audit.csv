@@ -1,0 +1,7 @@
+﻿"DisplayName","UserPrincipalName","Department","JobTitle","UserType","AccountEnabled","CreatedDateTime","HygieneStatus"
+"Devon Brooks","dbrooks@contosolab.onmicrosoft.com","IT","Systems Administrator","Member","True","12/13/2026 4:35:14 AM","Compliant"
+"IAM Lab Admin","iam-admain@contosolab.onmicrosoft.com","UNASSIGNED",,"Member","True","12/13/2026 3:23:42 AM","Missing Department Attribute"
+"Jordan Vance","jvance@contosolab.onmicrosoft.com","Finance","Financial Analyst","Member","True","12/13/2026 4:35:12 AM","Compliant"
+"Tenant Owner (Redacted)","tenant.owner_example.com#EXT#@contosolab.onmicrosoft.com","UNASSIGNED",,"Member","True","11/26/2026 6:12:07 PM","Missing Department Attribute"
+"Maya Lin","mlin@contosolab.onmicrosoft.com","Finance","Senior Accountant","Member","True","12/13/2026 4:35:13 AM","Compliant"
+

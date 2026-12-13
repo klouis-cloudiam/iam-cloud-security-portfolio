@@ -1,0 +1,5 @@
+﻿"Timestamp","UserPrincipalName","Department","GroupAssigned","Status","Details"
+"2026-12-12 23:35:12","jvance@contosolab.onmicrosoft.com","Finance","SG-Finance-Dept","Created","ObjectId: 8bc2ba98-fdfc-4085-a5d5-6c0fefe8a08a"
+"2026-12-12 23:35:13","mlin@contosolab.onmicrosoft.com","Finance","SG-Finance-Dept","Created","ObjectId: 71aceb1e-2f57-4a55-9662-118e2496720f"
+"2026-12-12 23:35:13","dbrooks@contosolab.onmicrosoft.com","IT","None","Created","ObjectId: 3e59e3bb-faa3-4f0d-aa60-b7eec52b523c"
+

@@ -1,0 +1,7 @@
+﻿# Secrets & local environment files
+*.env
+*.secret
+*.pfx
+*.pem
+*.key
+.vscode/
