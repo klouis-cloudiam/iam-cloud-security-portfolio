@@ -1,0 +1,7 @@
+AppName,SanitizedAppId,Owners,CredCount,GraphRoles,Severity,Findings
+IAM-JML-Automation,c04a946c-xxxx-xxxx-xxxx-xxxxxxxxxxxx,0,0,Domain.Read.All; Group.ReadWrite.All; User.ReadWrite.All,High,Orphaned app (0 owners) | Over-privileged Graph roles: User.ReadWrite.All
+lab-nhi-overprivileged-app,1453bb3f-xxxx-xxxx-xxxx-xxxxxxxxxxxx,0,0,Directory.ReadWrite.All,High,Orphaned app (0 owners) | Over-privileged Graph roles: Directory.ReadWrite.All
+lab-nhi-expiring-secret,495ee309-xxxx-xxxx-xxxx-xxxxxxxxxxxx,0,1,None,Medium,Orphaned app (0 owners) | ClientSecret expires in 6d
+lab-nhi-healthy-app,af91d24c-xxxx-xxxx-xxxx-xxxxxxxxxxxx,0,1,None,Medium,Orphaned app (0 owners)
+nhi-governance-auditor,a72c06a9-xxxx-xxxx-xxxx-xxxxxxxxxxxx,0,1,Application.Read.All; Directory.Read.All,Medium,Orphaned app (0 owners)
+lab-nhi-orphaned-app,c731c3c9-xxxx-xxxx-xxxx-xxxxxxxxxxxx,1,0,None,Low,Compliant

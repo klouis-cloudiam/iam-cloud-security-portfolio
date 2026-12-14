@@ -1,0 +1,5 @@
+﻿.env
+*.raw.json
+*secret*
+*credentials*
+__pycache__/

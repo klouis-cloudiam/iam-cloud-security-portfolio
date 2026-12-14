@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Entra ID NHI Governance Scorecard</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 32px; background: #0d1117; color: #e6edf3; }
+  h1 { margin-bottom: 4px; }
+  .meta { color: #8b949e; margin-bottom: 20px; }
+  .cards { display: flex; gap: 16px; margin-bottom: 24px; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 14px 20px; min-width: 120px; }
+  .card span { display: block; font-size: 26px; font-weight: bold; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; }
+  th, td { border: 1px solid #30363d; padding: 10px; text-align: left; font-size: 14px; }
+  th { background: #21262d; }
+  tr.high td:nth-child(6) { color: #ff7b72; }
+  tr.medium td:nth-child(6) { color: #d29922; }
+  tr.low td:nth-child(6) { color: #3fb950; }
+</style>
+</head>
+<body>
+  <h1>Entra ID Non-Human Identity (NHI) Scorecard</h1>
+  <div class="meta">Generated 2026-12-14 02:21 UTC | Sanitized App IDs</div>
+  <div class="cards">
+    <div class="card">Total Apps<span>6</span></div>
+    <div class="card">High Risk<span style="color:#ff7b72">2</span></div>
+    <div class="card">Medium Risk<span style="color:#d29922">3</span></div>
+    <div class="card">Low / Clean<span style="color:#3fb950">1</span></div>
+  </div>
+  <table>
+    <thead><tr><th>App Name</th><th>Sanitized App ID</th><th>Owners</th><th>Creds</th><th>Graph App Roles</th><th>Severity</th><th>Findings</th></tr></thead>
+    <tbody><tr class='high'><td>IAM-JML-Automation</td><td><code>c04a946c-xxxx-xxxx-xxxx-xxxxxxxxxxxx</code></td><td>0</td><td>0</td><td>Domain.Read.All; Group.ReadWrite.All; User.ReadWrite.All</td><td><strong>High</strong></td><td>Orphaned app (0 owners) | Over-privileged Graph roles: User.ReadWrite.All</td></tr>
+<tr class='high'><td>lab-nhi-overprivileged-app</td><td><code>1453bb3f-xxxx-xxxx-xxxx-xxxxxxxxxxxx</code></td><td>0</td><td>0</td><td>Directory.ReadWrite.All</td><td><strong>High</strong></td><td>Orphaned app (0 owners) | Over-privileged Graph roles: Directory.ReadWrite.All</td></tr>
+<tr class='medium'><td>lab-nhi-expiring-secret</td><td><code>495ee309-xxxx-xxxx-xxxx-xxxxxxxxxxxx</code></td><td>0</td><td>1</td><td>None</td><td><strong>Medium</strong></td><td>Orphaned app (0 owners) | ClientSecret expires in 6d</td></tr>
+<tr class='medium'><td>lab-nhi-healthy-app</td><td><code>af91d24c-xxxx-xxxx-xxxx-xxxxxxxxxxxx</code></td><td>0</td><td>1</td><td>None</td><td><strong>Medium</strong></td><td>Orphaned app (0 owners)</td></tr>
+<tr class='medium'><td>nhi-governance-auditor</td><td><code>a72c06a9-xxxx-xxxx-xxxx-xxxxxxxxxxxx</code></td><td>0</td><td>1</td><td>Application.Read.All; Directory.Read.All</td><td><strong>Medium</strong></td><td>Orphaned app (0 owners)</td></tr>
+<tr class='low'><td>lab-nhi-orphaned-app</td><td><code>c731c3c9-xxxx-xxxx-xxxx-xxxxxxxxxxxx</code></td><td>1</td><td>0</td><td>None</td><td><strong>Low</strong></td><td>Compliant</td></tr></tbody>
+  </table>
+</body>
+</html>
