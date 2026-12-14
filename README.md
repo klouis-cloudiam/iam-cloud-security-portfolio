@@ -9,7 +9,7 @@ LinkedIn: https://www.linkedin.com/in/kianulouis
 | Project | Focus Area | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | [01 - Entra ID JML Automation & Hygiene Audit](./01-entra-jml-automation/) | Automated user onboarding, department-based RBAC group assignment, and directory hygiene reporting | Microsoft Entra ID, Microsoft Graph API, PowerShell, OAuth 2.0 | Complete |
-| 02 - Azure IAM and Cloud Security (IaC) | Role-based access controls, policy guardrails, and repeatable tenant configuration | Terraform, Microsoft Azure, Entra ID | Planned |
+| 02 - Non-Human Identity (NHI) & Service Principal Governance Toolkit | Auditing App Registrations and Service Principals for missing owners, expiring secrets, and over-privileged Graph permissions with automated risk scoring | Microsoft Entra ID, Microsoft Graph API, PowerShell, Python | In Progress |
 
 ## Core Focus
 
